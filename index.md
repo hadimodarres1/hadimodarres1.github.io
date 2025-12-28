@@ -5,12 +5,13 @@ entries_layout: grid
 classes: wide
 
 ---
+Hi! I'm Hadi, a data scientist working in healthcare.
 
-I’m a Principal Data Scientist at NHS England, where I work on building and deploying machine learning models using large-scale healthcare data to support earlier diagnosis, service planning, and better outcomes for patients and the NHS workforce. My work focuses on developing end-to-end, reproducible data science pipelines and interpretable models that can be used in real operational settings.
+I'm currently focusing on building and deploying analytical tools using large-scale health data to support earlier diagnosis, better service planning, and improved outcomes for patients. I enjoy working on end-to-end solutions — from shaping questions with clinicians and policy teams, to developing reproducible pipelines and interpretable models that can be used in real operational settings.
 
-Before joining NHS England, I led data science work at a medical device start-up developing AI tools for detecting cognitive impairment, and earlier worked as an analytics consultant across a range of sectors. I have a PhD in Engineering from the University of Cambridge, and my background spans academic research, healthcare, and applied machine learning. 
+Previously, I led data science at a medical device start-up developing AI tools for detecting cognitive impairment, and before that worked as an analytics consultant across a range of sectors. I hold a PhD in Engineering from the University of Cambridge, and my background spans academic research, healthcare, and applied machine learning.
 
-Below you will find examples of some of the projects from my recent work and PhD.
+Below are examples of projects from my recent work and PhD that reflect my interest in using data science to solve meaningful, real-world problems.
 
 {% assign items = site.projects | sort: "order" %}
 
